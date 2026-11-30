@@ -27,9 +27,14 @@ jobs:
         uses: GreenTech-Solutions/factorio-mod-tools@v1
 
   load:
-    name: load in Factorio
+    name: load in Factorio${{ matrix.extra-mods && format(' with {0}', matrix.extra-mods) || ', no planet' }}
     runs-on: ubuntu-latest
     timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        # Alone, so a missing plant cannot crash it, and with one of the planets whose plants it retextures.
+        extra-mods: ["", tenebris-prime]
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -38,8 +43,7 @@ jobs:
         with:
           factorio-username: ${{ vars.FACTORIO_USERNAME }}
           factorio-token: ${{ secrets.FACTORIO_PLAYER_TOKEN }}
-          # The retexture edits the plants of Tenebris, so it is loaded with one of the planets it supports.
-          extra-mods: tenebris-prime
+          extra-mods: ${{ matrix.extra-mods }}
 
   release:
     name: release
