@@ -38,6 +38,8 @@ jobs:
         with:
           factorio-username: ${{ vars.FACTORIO_USERNAME }}
           factorio-token: ${{ secrets.FACTORIO_PLAYER_TOKEN }}
+          # The retexture edits the plants of Tenebris, so it is loaded with one of the planets it supports.
+          extra-mods: tenebris-prime
 
   release:
     name: release
