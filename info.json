@@ -2,10 +2,10 @@
   "name": "Tenebris_plants_retexture-Updated",
   "version": "1.2.3",
   "factorio_version": "2.1",
-  "title": "Tenebris plants retexture (2.1)",
-  "author": "mafisto, updated by Alex Green",
+  "title": "Tenebris plants retexture Updated",
+  "author": "mafisto, Alex Green",
   "homepage": "https://github.com/GreenTech-Solutions/Tenebris_plants_retexture-Updated",
-  "description": "Change plants of Tenebris. Only visual change.\nTenebris plants retexture by mafisto, updated for Factorio 2.1.",
+  "description": "New textures for the Lucifunnel, Glowdentale, Tenecap and Quartz node of Tenebris Prime.",
   "dependencies": [
     "base >= 2.1.0",
     "space-age >= 2.1.0",
