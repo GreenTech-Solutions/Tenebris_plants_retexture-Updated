@@ -1,20 +1,31 @@
-# Tenebris_plants_retexture-Updated
+> Players: the description, downloads and discussion are on the [mod portal page](https://mods.factorio.com/mod/Tenebris_plants_retexture-Updated).
 
-> Fork of [Tenebris plants retexture](https://mods.factorio.com/mod/Tenebris_plants_retexture) by mafisto, updated for
-> Factorio 2.1 and published as `Tenebris_plants_retexture-Updated`. All credit for the mod and its textures goes to
-> mafisto. The original has no public repository: `master` up to the tag `v1.0.0` is release 1.0.0 from the mod portal
-> as it is.
+# Tenebris plants retexture Updated
 
-The fork changes what 2.1 needs; the list is in [changelog.txt](changelog.txt).
+Source of the `Tenebris_plants_retexture-Updated` mod for Factorio 2.1 and Space Age.
 
-## Switching from Tenebris plants retexture
+## Upstream
 
-Remove the original and install this mod: the two do not load together. Only the look of the plants changes.
+A fork of [Tenebris plants retexture](https://mods.factorio.com/mod/Tenebris_plants_retexture) by mafisto. The original has no public repository, so the base is release 1.0.0 from the mod portal as it is, tagged `v1.0.0`. The fork ports the mod to Factorio 2.1, lets saves with `Tenebris_plants_retexture` switch over (`migrates_from` in `info.json`) and loads without Tenebris. The textures are unchanged.
+
+## Layout
+
+| Path | What |
+| --- | --- |
+| `data-final-fixes.lua` | Replaces the pictures of the `lucifunnel`, `glowdentale` and `tenecap` plants and the `quartz-node` simple entity, and resizes the selection boxes of `lucifunnel` and `tenecap`. Each replacement runs only when its target prototype exists. The prototypes come from Tenebris Prime, the 2.1 fork of Tenebris (`tenebris`, also an optional dependency, has 2.0 releases only) |
+| `graphics/entity/` | The textures, four variations per entity |
+| `tools/portal/` | Mod portal page (`description.md`) and the script that publishes it |
+
+There is no `control.lua`: the mod keeps nothing in a save.
+
+## Checks and releases
+
+Checks, the load test and releases run through [factorio-mod-tools](https://github.com/GreenTech-Solutions/factorio-mod-tools) (`.github/workflows/release.yml`). Run `factorio-mod-check` locally before a pull request. A pull request with a release-triggering commit needs a `changes/<name>.<type>` fragment or the `no-notes` label (details in the factorio-mod-tools README). The release workflow writes the version and `changelog.txt`, so do not edit them by hand.
 
 ## License
 
-MIT, as the original is published on the mod portal: [LICENSE](LICENSE). The original description follows.
+[MIT](./LICENSE), as the original is published on the mod portal.
 
----
+## Credits
 
-Change textures for plants of Tenebris. You can use this mods textures as you want
+- mafisto, the author of Tenebris plants retexture and its textures
