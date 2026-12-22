@@ -14,13 +14,15 @@ A fork of [Tenebris plants retexture](https://mods.factorio.com/mod/Tenebris_pla
 | --- | --- |
 | `data-final-fixes.lua` | Replaces the pictures of the `lucifunnel`, `glowdentale` and `tenecap` plants and the `quartz-node` simple entity, and resizes the selection boxes of `lucifunnel` and `tenecap`. Each replacement runs only when its target prototype exists. The prototypes come from Tenebris Prime, the 2.1 fork of Tenebris |
 | `graphics/entity/` | The textures, four variations per entity |
-| `tools/portal/` | Mod portal page (`description.md`), its gallery (`images/`), the pictures in its text (`inline/`) and the scripts that publish them |
+| `tools/portal/` | Mod portal page: text (`description.md`), other fields (`details.json`), pictures in the text (`inline/`) and the gallery (`images/`) with the script that sets it (`images.sh`) |
 
 There is no `control.lua`: the mod keeps nothing in a save.
 
 ## Checks and releases
 
 Checks, the load test and releases run through [factorio-mod-tools](https://github.com/GreenTech-Solutions/factorio-mod-tools) (`.github/workflows/release.yml`). Run `factorio-mod-check` locally before a pull request. A pull request with a release-triggering commit needs a `changes/<name>.<type>` fragment or the `no-notes` label (details in the factorio-mod-tools README). The release workflow writes the version and `changelog.txt`, so do not edit them by hand.
+
+The mod portal page is set from `info.json` and `tools/portal/` on a push to `master` that changes them and after a release (`portal.yml`). The gallery is set on a push that changes it (`gallery.yml`).
 
 ## License
 
