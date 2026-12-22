@@ -2,7 +2,7 @@ local Lucifunnel_scale = 0.3
 local Glowdentale_scale = 0.15
 local Tenecap_scale = 0.25
 local Quartz_node_scale = 0.4
--- The mod is optional for both Tenebris and Tenebris Prime: a plant that is not there is left alone.
+-- Tenebris Prime is optional: a plant that is not there is left alone.
 local plants = data.raw.plant or {}
 --Lucifunnel
 if plants["lucifunnel"] then
