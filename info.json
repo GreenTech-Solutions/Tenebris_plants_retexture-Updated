@@ -10,7 +10,6 @@
     "base >= 2.1.0",
     "space-age >= 2.1.0",
     "? tenebris-prime",
-    "? tenebris",
     "! Tenebris_plants_retexture"
   ],
   "migrates_from": [
