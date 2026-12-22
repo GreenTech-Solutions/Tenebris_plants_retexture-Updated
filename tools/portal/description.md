@@ -2,6 +2,8 @@
 
 Retextures the Lucifunnel, Glowdentale, Tenecap and Quartz node on Tenebris Prime. The new Lucifunnel and Glowdentale still glow in the dark. Recipes, yields and map generation are unchanged.
 
+![The same farm with the original plants and with the new textures](https://raw.githubusercontent.com/GreenTech-Solutions/Tenebris_plants_retexture-Updated/master/tools/portal/inline/original-and-new.jpg)
+
 This is a fork of [Tenebris plants retexture](https://mods.factorio.com/mod/Tenebris_plants_retexture) by mafisto. I ported it to Factorio 2.1.
 
 ## Before you install
