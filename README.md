@@ -14,7 +14,7 @@ A fork of [Tenebris plants retexture](https://mods.factorio.com/mod/Tenebris_pla
 | --- | --- |
 | `data-final-fixes.lua` | Replaces the pictures of the `lucifunnel`, `glowdentale` and `tenecap` plants and the `quartz-node` simple entity, and resizes the selection boxes of `lucifunnel` and `tenecap`. Each replacement runs only when its target prototype exists. The prototypes come from Tenebris Prime, the 2.1 fork of Tenebris (`tenebris`, also an optional dependency, has 2.0 releases only) |
 | `graphics/entity/` | The textures, four variations per entity |
-| `tools/portal/` | Mod portal page (`description.md`) and the script that publishes it |
+| `tools/portal/` | Mod portal page (`description.md`), its gallery (`images/`) and the scripts that publish them |
 
 There is no `control.lua`: the mod keeps nothing in a save.
 
